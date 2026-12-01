@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-11-30 (reply-triage run)
+Last triage: 2026-12-01 (reply-triage run)
 
 ## Hot
 None.
@@ -48,3 +48,4 @@ None.
 - 2026-11-27 (later scheduled reply-triage run): searched all 19 logged prospect domains plus bombolone.co.uk with from: (3d, excluding sent), bounce/mailer-daemon/postmaster/undeliverable/delivery-status/out-of-office/unsubscribe/STOP (3d) and inbox (2d). No prospect replies, bounces or unsubscribes. Inbox is internal digests, Black Friday promos, LinkedIn/TikTok/PostHog/GitHub notices and a RevenueCat DPA notice. Sent (3d, excluding self) has no Tenbreads outreach to logged prospects: the 13 touch-2 drafts and 5 touch-1 drafts are still unsent. No `TB/` labels applied (nothing to label). No reply drafts. suppression.csv and outreach-log.csv unchanged.
 - 2026-11-30 (scheduled reply-triage run): searched all 19 prospect domains with from: (5d), bounce/mailer-daemon/postmaster/undeliverable/out-of-office/unsubscribe/STOP (4d) and inbox (3d). No prospect replies, bounces or unsubscribes. Inbox is the internal digest, LinkedIn, newsletters and promos only. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged (touch 3 drafts from 2026-11-30 remain as logged).
 - 2026-11-30 (later scheduled reply-triage run): searched all 19 prospect domains (from:), mailer-daemon/postmaster and undeliverable/unsubscribe/STOP subjects (5d) and inbox (5d). No prospect replies, bounces or unsubscribes. Inbox is internal digests, LinkedIn, newsletters and promos only. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
+- 2026-12-01 run: prospect-domain (all 19 prospects)/bounce/STOP/unsubscribe search (10d) matched only the already-logged Individual Restaurants auto-acknowledgement (ref 46312, not a human reply); inbox (4d) is digests/newsletters/LinkedIn only; sent (10d) shows touch 1-3 outreach plus internal digests. No human replies, bounces or unsubscribes. No labels, drafts, suppression or log changes.
