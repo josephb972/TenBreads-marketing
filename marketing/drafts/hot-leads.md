@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-01 (reply-triage run)
+Last triage: 2026-12-02 (reply-triage run)
 
 ## Hot
 None.
@@ -50,3 +50,4 @@ None.
 - 2026-11-30 (later scheduled reply-triage run): searched all 19 prospect domains (from:), mailer-daemon/postmaster and undeliverable/unsubscribe/STOP subjects (5d) and inbox (5d). No prospect replies, bounces or unsubscribes. Inbox is internal digests, LinkedIn, newsletters and promos only. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
 - 2026-12-01 run: prospect-domain (all 19 prospects)/bounce/STOP/unsubscribe search (10d) matched only the already-logged Individual Restaurants auto-acknowledgement (ref 46312, not a human reply); inbox (4d) is digests/newsletters/LinkedIn only; sent (10d) shows touch 1-3 outreach plus internal digests. No human replies, bounces or unsubscribes. No labels, drafts, suppression or log changes.
 - 2026-12-01 run: inbox (10d, non-internal) and prospect-domain/bounce search (14d, all 19 prospect domains) show no human prospect replies, bounces or unsubscribes. Only match is the Individual Restaurants auto-acknowledgement (ref 46312, already logged; not a reply). Rest is newsletters, Stripe/LinkedIn notices, DMARC and internal mail. No TB/ labels applied, no reply drafts, suppression.csv and outreach-log.csv unchanged. Touch 3 drafts remain unsent.
+- 2026-12-02 (scheduled reply-triage run): searched all 19 prospect domains (from:, 10d, excluding sent) and bounce/mailer-daemon/undeliverable/out-of-office/unsubscribe/STOP/wrong-person (10d). No prospect replies, bounces or unsubscribes; matches were only newsletters, LinkedIn/GitHub notices and two internal-owner emails. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
