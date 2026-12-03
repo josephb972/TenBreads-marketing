@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-03 (scheduled reply-triage run)
+Last triage: 2026-12-03 (second scheduled reply-triage run)
 
 ## Hot
 None.
@@ -53,3 +53,4 @@ None.
 - 2026-12-02 (scheduled reply-triage run): searched all 19 prospect domains (from:, 10d, excluding sent) and bounce/mailer-daemon/undeliverable/out-of-office/unsubscribe/STOP/wrong-person (10d). No prospect replies, bounces or unsubscribes; matches were only newsletters, LinkedIn/GitHub notices and two internal-owner emails. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
 - 2026-12-02 (later scheduled reply-triage run): searched all 19 prospect domains (from:, 3d, excluding sent) and mailer-daemon/postmaster/undeliverable/delivery-status/out-of-office/automatic-reply/unsubscribe/STOP/Re: (3d). No prospect replies, bounces or unsubscribes; matches were only newsletters, LinkedIn/GitHub/Product Hunt notices and two internal-owner emails. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
 - 2026-12-03 (scheduled reply-triage run): searched all 24 prospect domains (19 earlier plus 5 new 2026-12-03 touch-1 drafts: rocketfarmrestaurants.com, sagehospitalitygroup.com, hydesbrewery.com, blindtigerinns.co.uk, thecornishbakery.com) with from: (4d, excluding sent): no results. Bounce/mailer-daemon/postmaster/undeliverable/delivery-status/automatic-reply/out-of-office/unsubscribe/STOP/Re: search (4d) matched only newsletters, LinkedIn/GitHub/TikTok/Product Hunt notices and two internal-owner emails. No prospect replies, bounces or unsubscribes. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
+- 2026-12-03 (later scheduled reply-triage run): searched all 23 prospect domains with from: (4d): no results. Bounce/mailer-daemon/postmaster/undeliverable/delivery-status/automatic-reply/out-of-office/unsubscribe/STOP/Re: search (4d, excluding sent) matched only 3 GitHub notifications for another repo. No prospect replies, bounces or unsubscribes. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
