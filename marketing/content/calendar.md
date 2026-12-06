@@ -24,3 +24,7 @@ Pillars rotate through the five problems in icp.md. Each week: 3 LinkedIn posts 
 | 2026-11-30 | 2 Substitution (CFO, UK/£) | LinkedIn post | content/2026-11-30/linkedin-2-substitution-cfo-uk.md | draft |
 | 2026-11-30 | 4 Catch-weight (Exec Chef) | LinkedIn post | content/2026-11-30/linkedin-3-catch-weight-chef.md | draft |
 | 2026-11-30 | 3 Ghost surcharges (AP Manager, UK/£) | Blog post | content/2026-11-30/blog-ghost-surcharges-uk.md | draft |
+| 2026-12-07 | 1 Price creep (Ops Director, UK/£) | LinkedIn post | content/2026-12-07/linkedin-1-price-creep-ops-uk.md | draft |
+| 2026-12-07 | 5 Missing credits (AP Manager, US/$) | LinkedIn post | content/2026-12-07/linkedin-2-missing-credits-ap-us.md | draft |
+| 2026-12-07 | 3 Ghost surcharges (CFO, US/$) | LinkedIn post | content/2026-12-07/linkedin-3-ghost-surcharges-cfo-us.md | draft |
+| 2026-12-07 | 4 Catch-weight (CFO, US/$) | Blog post | content/2026-12-07/blog-catch-weight-cfo-us.md | draft |
