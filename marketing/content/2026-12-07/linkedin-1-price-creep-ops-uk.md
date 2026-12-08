@@ -11,6 +11,6 @@ The insight for ops: a price file change is not a contract change. If the agreem
 
 A simple check: take your 10 highest-spend items. Compare the agreed price to the billed price on each invoice for the last 90 days. Write down every line where they differ.
 
-If you want us to do this on one Brakes, Bidfood, Reynolds or Booker account, we run a free 90-day lookback on your own invoices. It costs nothing. Message me and I will set it up.
+If you want us to do this on one Brakes, Bidfood, Reynolds or Booker account, Tenbreads runs a free 90-day lookback on your own invoices. It costs nothing. Message me and I will set it up.
 
 #FoodserviceOperations #SupplyChain
