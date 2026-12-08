@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-04 (scheduled reply-triage run, latest)
+Last triage: 2026-12-08 (scheduled reply-triage run, latest)
 
 ## Hot
 None.
@@ -56,3 +56,6 @@ None.
 - 2026-12-03 (later scheduled reply-triage run): searched all 23 prospect domains with from: (4d): no results. Bounce/mailer-daemon/postmaster/undeliverable/delivery-status/automatic-reply/out-of-office/unsubscribe/STOP/Re: search (4d, excluding sent) matched only 3 GitHub notifications for another repo. No prospect replies, bounces or unsubscribes. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
 - 2026-12-04 (scheduled reply-triage run): searched all 24 prospect domains (from:), mailer-daemon/postmaster and undeliverable/unsubscribe/STOP/automatic reply/out-of-office subjects (4d): no results. Inbox (5d) is newsletters, LinkedIn/GitHub/TikTok/PostHog/DMARC notices and internal-owner emails only. No prospect replies, bounces or unsubscribes. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
 - 2026-12-04 run: inbox (14d) and prospect-domain/bounce/STOP/unsubscribe search (7d, all 24 prospect domains) show no human replies, bounces or unsubscribes. Only prior Individual Restaurants auto-acknowledgement (already logged, not a reply). Remaining inbox is newsletters, notices, DMARC and internal mail. No labels, drafts, suppression or log changes.
+- 2026-12-07 run: searched all 24 prospect domains (14d), bounce/auto-reply/postmaster (14d, anywhere), inbox STOP/unsubscribe/re: (7d) and sent (30d). No prospect replies, bounces or unsubscribes; sent threads are single-message (no replies). Inbox is newsletters/notices/digests only. No labels, reply drafts, suppression or log changes.
+- 2026-12-07 (later scheduled reply-triage run): inbox (30d) plus prospect-domain/bounce/STOP/unsubscribe/auto-reply search (5d, all 24 prospect domains plus bombolone.co.uk) returned nothing. No prospect replies, bounces or unsubscribes. Inbox is newsletters/notices/internal-owner mail only. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
+- 2026-12-08 (scheduled reply-triage run): searched all 24 prospect domains (from:), mailer-daemon/postmaster/undeliverable/STOP/unsubscribe (5d, excluding sent): no results. Inbox (4d) is newsletters, Explee/Stripe/Firebase/Cloudflare notices and digests. One unrelated cold email ("School meal deliveries" from gobuzzhq.org, cc only, not an outreach reply) ignored. No prospect replies, bounces or unsubscribes. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
