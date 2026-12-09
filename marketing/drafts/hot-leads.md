@@ -1,9 +1,12 @@
 # Hot leads
 
-Last triage: 2026-12-08 (scheduled reply-triage run, latest)
+Last triage: 2026-12-09 (scheduled reply-triage run, latest)
 
 ## Hot
 None.
+
+## Replies needing owner attention (2026-12-09)
+- **Fresh Today (Ireland, school meals) - Ciaran Buckley, Logistics & Supply Chain Manager** - labelled `TB/not-now`. Not in outreach-log.csv: this was a manual outreach sent from jh@gobuzzhq.org (tenbreads@ cc'd). Ciaran said he runs this invoice-checking process himself and offered project help. Owner already replied on 2026-12-08 asking what leakage % he sees. No draft created (thread is on the owner's other address). Next step: wait for his answer; do not send further touches.
 
 ## Triage notes
 - `outreach-log.csv` has 3 rows (Hawksmoor, Bartolotta, USHG), all `draft_created` for touch 1. None are logged as sent, so replies are not expected yet.
@@ -60,3 +63,5 @@ None.
 - 2026-12-07 (later scheduled reply-triage run): inbox (30d) plus prospect-domain/bounce/STOP/unsubscribe/auto-reply search (5d, all 24 prospect domains plus bombolone.co.uk) returned nothing. No prospect replies, bounces or unsubscribes. Inbox is newsletters/notices/internal-owner mail only. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
 - 2026-12-08 (scheduled reply-triage run): searched all 24 prospect domains (from:), mailer-daemon/postmaster/undeliverable/STOP/unsubscribe (5d, excluding sent): no results. Inbox (4d) is newsletters, Explee/Stripe/Firebase/Cloudflare notices and digests. One unrelated cold email ("School meal deliveries" from gobuzzhq.org, cc only, not an outreach reply) ignored. No prospect replies, bounces or unsubscribes. No TB/ labels applied, no reply drafts. suppression.csv and outreach-log.csv unchanged.
 - 2026-12-08 (scheduled) run: searched all 24 prospect domains plus mailer-daemon/postmaster/STOP/unsubscribe (10d) and inbox (7d). No prospect replies, bounces or unsubscribes. Inbox is newsletters, Explee/Stripe/Firebase/Cloudflare notices, digests and DMARC reports only. One unrelated cold pitch ("School meal deliveries", jh@gobuzzhq.org, cc tenbreads, addressed to a third party) is not a reply to our outreach: not labelled. No `TB/` labels created, no reply drafts, suppression.csv and outreach-log.csv unchanged. Touch 2/3 and later-prospect touch 1 rows remain `draft`.
+
+- 2026-12-09 run: prospect-domain/bounce/STOP search (14d) returned nothing for the 23 logged prospects. No bounces or unsubscribes. One non-logged human reply (Fresh Today, above). `suppression.csv` unchanged. Logged touches unchanged.
