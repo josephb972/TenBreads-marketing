@@ -1,9 +1,12 @@
 # Hot leads
 
-Last triage: 2026-12-09 (scheduled reply-triage run, latest)
+Last triage: 2026-12-09 (scheduled reply-triage run, later run)
 
 ## Hot
-None.
+- **Shepherd's Run - Todd Keister, Executive Chef** - labelled `TB/hot`. Replied 2026-12-09 (UTC 00:42) to an Explee outreach sent 2026-12-08 from jg@baseambersystems.com (not via tenbreads@). He wrote: "thank you for the heads up. When time permits, please send me over your contract for review." Only visible here as an Explee notification (thread 1a25840742266b72); his own address is not in Gmail, so no Gmail reply draft was created. Reply from the Explee inbox.
+  - Note: he asks for a "contract". Tenbreads has no signed contract to send before an audit. Suggested reply (draft text only, not sent):
+    > Hello Todd, thank you for replying. Before any contract, we offer a free 90-day check. We need three things: one distributor account, 90 days of invoices, and your price agreement. We compare each invoice line to your agreed prices and show you the overcharges found. It costs nothing. If you want to continue after that, I will send our terms in writing for review. Can you send those three items? Joseph at Tenbreads, 119B Kenton Road, Harrow, HA3 0AZ, United Kingdom. Reply STOP and I won't email you again.
+  - Owner to confirm what terms/contract document, if any, to share. Not in outreach-log.csv (logged as manual/Explee row).
 
 ## Replies needing owner attention (2026-12-09)
 - **Fresh Today (Ireland, school meals) - Ciaran Buckley, Logistics & Supply Chain Manager** - labelled `TB/not-now`. Not in outreach-log.csv: this was a manual outreach sent from jh@gobuzzhq.org (tenbreads@ cc'd). Ciaran said he runs this invoice-checking process himself and offered project help. Owner already replied on 2026-12-08 asking what leakage % he sees. No draft created (thread is on the owner's other address). Next step: wait for his answer; do not send further touches.
@@ -65,3 +68,5 @@ None.
 - 2026-12-08 (scheduled) run: searched all 24 prospect domains plus mailer-daemon/postmaster/STOP/unsubscribe (10d) and inbox (7d). No prospect replies, bounces or unsubscribes. Inbox is newsletters, Explee/Stripe/Firebase/Cloudflare notices, digests and DMARC reports only. One unrelated cold pitch ("School meal deliveries", jh@gobuzzhq.org, cc tenbreads, addressed to a third party) is not a reply to our outreach: not labelled. No `TB/` labels created, no reply drafts, suppression.csv and outreach-log.csv unchanged. Touch 2/3 and later-prospect touch 1 rows remain `draft`.
 
 - 2026-12-09 run: prospect-domain/bounce/STOP search (14d) returned nothing for the 23 logged prospects. No bounces or unsubscribes. One non-logged human reply (Fresh Today, above). `suppression.csv` unchanged. Logged touches unchanged.
+
+- 2026-12-09 (later run): all 24 prospect domains plus bounce/STOP/unsubscribe (10d) returned nothing. Inbox (5d) showed one Explee reply notification (Todd Keister, Shepherd's Run) -> TB/hot. Created label TB/hot. suppression.csv unchanged.
