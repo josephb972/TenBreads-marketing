@@ -93,6 +93,26 @@ Show the audit report excerpt and the claim memo header. State that the memo goe
 
 ---
 
+## Slide 7b — UK variant of slide 7 (use for UK prospects instead of slide 7)
+
+*Illustrative example. Not a client result. Same inputs as slide 7 shown in £; this is not a currency conversion.*
+
+| Item | Value |
+|---|---|
+| Group size | 12 units |
+| Weekly spend per location | £7,500 |
+| Annual food purchasing | £4.68M (12 × £7,500 × 52) |
+| Average industry leakage | 1.8% of invoice total |
+| Annual margin leakage | £84,240 |
+| SaaS cost at £500/mo | £6,000/yr |
+| Net saving after SaaS | £78,240 |
+
+Distributor named on UK slides: Brakes, Bidfood, Reynolds, Direct Seafoods or Booker, matching the prospect. Use "nominated supply agreement" and "credit note" in UK speaker notes.
+
+**Speaker note:** Confirm £ SaaS pricing with the owner before quoting; the £500/mo figure here mirrors the US tier and is not a confirmed UK price.
+
+---
+
 ## Slide 8 — How you pay
 
 | Option | Model | Best for |
@@ -103,7 +123,7 @@ Show the audit report excerpt and the claim memo header. State that the memo goe
 
 Example (illustrative): $10,000 found under Contingency. You keep $7,500. Tenbreads earns $2,500.
 
-**Speaker note:** For the SaaS option, show the break-even: at $15k/mo of overcharges, 25% is $3,750/mo against a $500 flat fee. Check the figures before presenting.
+**Speaker note:** For the SaaS option, show the break-even: at $15k/mo of overcharges, 25% is $3,750/mo against a $500 flat fee. Check: 25% × $15,000 = $3,750/mo, which is 7.5x the $500 flat fee. Above that overcharge level SaaS costs less; below $2,000/mo of overcharges contingency costs less.
 
 ---
 
@@ -132,6 +152,6 @@ Contact block: sender name, physical address and unsubscribe line as required by
 ## Open items before this deck is used
 
 - [ ] Owner to confirm the SaaS break-even wording (slide 8).
-- [ ] Owner to confirm whether UK slides use the £ figures for the same illustrative example (not yet written).
+- [ ] Owner to confirm the £ figures on slide 7b and the £ SaaS price (slide 7b drafted, not approved).
 - [ ] No client logos, testimonials or results exist yet. Do not add any without written permission and verified results.
 - [ ] Deck not built or deployed. This outline is the source for the slides.
