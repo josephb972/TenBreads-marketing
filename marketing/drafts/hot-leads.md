@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-09 (scheduled reply-triage run, later run)
+Last triage: 2026-12-10 (scheduled reply-triage run)
 
 ## Hot
 - **Shepherd's Run - Todd Keister, Executive Chef** - labelled `TB/hot`. Replied 2026-12-09 (UTC 00:42) to an Explee outreach sent 2026-12-08 from jg@baseambersystems.com (not via tenbreads@). He wrote: "thank you for the heads up. When time permits, please send me over your contract for review." Only visible here as an Explee notification (thread 1a25840742266b72); his own address is not in Gmail, so no Gmail reply draft was created. Reply from the Explee inbox.
@@ -70,3 +70,4 @@ Last triage: 2026-12-09 (scheduled reply-triage run, later run)
 - 2026-12-09 run: prospect-domain/bounce/STOP search (14d) returned nothing for the 23 logged prospects. No bounces or unsubscribes. One non-logged human reply (Fresh Today, above). `suppression.csv` unchanged. Logged touches unchanged.
 
 - 2026-12-09 (later run): all 24 prospect domains plus bounce/STOP/unsubscribe (10d) returned nothing. Inbox (5d) showed one Explee reply notification (Todd Keister, Shepherd's Run) -> TB/hot. Created label TB/hot. suppression.csv unchanged.
+- 2026-12-10 run: inbox (3d), sent (3d) and bounce/STOP/unsubscribe (7d) searches show no new prospect replies, bounces or unsubscribes. Todd Keister (TB/hot) and Fresh Today (TB/not-now) unchanged and still awaiting owner action. Explee notice 2026-12-10: sending paused on the Explee account (budget set to $0 by another Explee account). Informational only; not actioned. Nothing labelled; no drafts, suppression or log changes.
