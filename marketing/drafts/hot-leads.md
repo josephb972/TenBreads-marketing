@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-10 (scheduled reply-triage run)
+Last triage: 2026-12-11 (scheduled reply-triage run)
 
 ## Hot
 - **Shepherd's Run - Todd Keister, Executive Chef** - labelled `TB/hot`. Replied 2026-12-09 (UTC 00:42) to an Explee outreach sent 2026-12-08 from jg@baseambersystems.com (not via tenbreads@). He wrote: "thank you for the heads up. When time permits, please send me over your contract for review." Only visible here as an Explee notification (thread 1a25840742266b72); his own address is not in Gmail, so no Gmail reply draft was created. Reply from the Explee inbox.
@@ -73,3 +73,5 @@ Last triage: 2026-12-10 (scheduled reply-triage run)
 - 2026-12-10 run: inbox (3d), sent (3d) and bounce/STOP/unsubscribe (7d) searches show no new prospect replies, bounces or unsubscribes. Todd Keister (TB/hot) and Fresh Today (TB/not-now) unchanged and still awaiting owner action. Explee notice 2026-12-10: sending paused on the Explee account (budget set to $0 by another Explee account). Informational only; not actioned. Nothing labelled; no drafts, suppression or log changes.
 - 2026-12-10 (later scheduled run): all 24 prospect domains (3d), bounce/STOP/unsubscribe (3d) and inbox (3d) show no new prospect replies, bounces or unsubscribes. Todd Keister (TB/hot) and Fresh Today (TB/not-now) unchanged, awaiting owner. No labels, drafts, suppression or log changes.
 - 2026-12-11 (scheduled reply-triage run): all 24 prospect domains plus freshtoday.ie, mailer-daemon/postmaster (3d) returned nothing; bounce/auto-reply/STOP/unsubscribe search (3d) matched only newsletters and notices. Inbox (3d) adds only Explee billing/notice mail. No new prospect replies, bounces or unsubscribes. Todd Keister (TB/hot) and Fresh Today (TB/not-now) unchanged, awaiting owner. No labels, drafts, suppression or log changes.
+
+- 2026-12-11 run: inbox (3d), TB/ labels and prospect-domain/bounce search (5d) show no new prospect replies, bounces or unsubscribes. Existing TB/hot (Shepherd's Run) and TB/not-now (Fresh Today) unchanged; Shepherd's Run reply draft text above still awaits owner. Explee notices: "Sending paused" (2026-12-10) and "free days of Growth have ended" - owner may need to check the Explee account. No new labels, drafts, suppression or log changes.
