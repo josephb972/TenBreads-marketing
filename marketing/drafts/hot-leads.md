@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-16 15:15 UTC (scheduled reply-triage run)
+Last triage: 2026-12-16 19:15 UTC (scheduled reply-triage run)
 
 ## Hot
 - **Shepherd's Run - Todd Keister, Executive Chef** - labelled `TB/hot`. Replied 2026-12-09 (UTC 00:42) to an Explee outreach sent 2026-12-08 from jg@baseambersystems.com (not via tenbreads@). He wrote: "thank you for the heads up. When time permits, please send me over your contract for review." Only visible here as an Explee notification (thread 1a25840742266b72); his own address is not in Gmail, so no Gmail reply draft was created. Reply from the Explee inbox.
