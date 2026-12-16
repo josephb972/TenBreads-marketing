@@ -38,6 +38,7 @@
   .note{font-size:12px;color:var(--mute)}
   .btn{display:inline-block;background:linear-gradient(135deg,var(--orange2),#ff5a0a);color:#fff;border-radius:8px;padding:12px 20px;font-weight:700;text-decoration:none;margin-top:8px}
   .warn{color:#ffb4a0;font-size:13px;min-height:1.2em}
+  @media print{.panel{background:#fff;color:#000;border:1px solid #000}.panel label,.hint{color:#000}.btn{display:none}}
   footer{margin-top:28px;font-size:12px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
   footer a{color:var(--orange)}
 </style>
@@ -52,7 +53,7 @@
   <div class="panel">
     <div class="inputs">
       <div><label for="units">Locations</label><input id="units" type="number" min="1" step="1" value="12" inputmode="numeric"></div>
-      <div><label for="spend">Weekly spend per location</label><input id="spend" type="number" min="0" step="100" value="7500" inputmode="decimal"></div>
+      <div><label for="spend">Weekly spend per location (<span class="cs">$</span>)</label><input id="spend" type="number" min="0" step="100" value="7500" inputmode="decimal"></div>
       <div><label for="leak">Leakage % of invoice total</label><input id="leak" type="number" min="0" max="100" step="0.1" value="1.8" inputmode="decimal"><div class="hint">Illustrative: ~1.8% is a typical industry figure. Your 90-day lookback shows your real number.</div></div>
       <div><label for="cur">Currency</label><select id="cur"><option value="$">$ USD</option><option value="£">£ GBP</option><option value="€">€ EUR</option></select></div>
     </div>
@@ -62,16 +63,17 @@
   <div class="out" aria-live="polite">
     <div class="stat hl"><div class="k">Annual purchasing</div><div class="v" id="purch">—</div><div class="d">units × weekly spend × 52</div></div>
     <div class="stat hl"><div class="k">Annual leakage</div><div class="v" id="leakAmt">—</div><div class="d">purchasing × leakage %</div></div>
-    <div class="stat"><div class="k">Contingency fee (25%)</div><div class="v" id="cont">—</div><div class="d" id="contD">Only on credits actually booked. $0 out of pocket.</div></div>
+    <div class="stat"><div class="k">Contingency fee (25%)</div><div class="v" id="cont">—</div><div class="d" id="contD">Only on credits actually booked. Nothing out of pocket.</div></div>
     <div class="stat"><div class="k">SaaS retainer</div><div class="v" id="saas">—</div><div class="d" id="saasD"></div></div>
   </div>
 
   <h2>Fee options side by side</h2>
   <table>
-    <thead><tr><th>Option</th><th class="n">Annual fee</th><th class="n">You keep (if leakage is fully recovered)</th></tr></thead>
+    <thead><tr><th>Option</th><th class="n">Annual fee</th><th class="n">You keep (if all modeled leakage is recovered)</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
-  <p class="note">Recovery is never guaranteed: fees apply to credits the distributor actually issues. Contingency scenario assumes the full modeled leakage is booked. Hybrid is ~$299/mo base plus 12–15% of recovered cash. Reference figures are in USD; other currencies use the same numbers as the tier amounts, with no FX conversion.</p>
+  <p class="note">Recovery is never guaranteed: fees apply to credits the distributor actually issues. Contingency scenario assumes the full modeled leakage is booked. Hybrid is about <span class="cs">$</span>299/mo base plus 12–15% of recovered cash. Tier amounts (500, 950, 299) are USD reference prices; choosing £ or € shows the same numbers with that symbol and no FX conversion. UK and EU pricing is quoted on request.</p>
+  <p class="note" id="be"></p>
 
   <p><a class="btn" href="audit-offer.html">Run the free 90-day lookback on your account →</a></p>
 
@@ -84,8 +86,9 @@
   function fmt(n,c){return c+Math.round(n).toLocaleString('en-US')}
   function calc(){
     var u=num('units'),s=num('spend'),l=num('leak'),c=$('cur').value;
-    if(isNaN(u)||isNaN(s)||isNaN(l)||l>100){$('warn').textContent='Enter non-negative numbers (leakage 0–100).';return}
-    var w=[];if(u<5)w.push('Under 5 units: too little invoice volume for a master contract audit.');
+    if(isNaN(u)||isNaN(s)||isNaN(l)||l>100){Array.prototype.forEach.call(["purch","leakAmt","cont","saas"],function(i){$(i).textContent="—"});$("rows").innerHTML="";$("be").textContent="";$('warn').textContent='Enter non-negative numbers (leakage 0–100).';return}
+    var w=[];if(u<5)w.push('Under 5 units: too little invoice volume for a master contract audit.');if(u>100)w.push('Over 100 units: contact us for a custom scope.');
+    Array.prototype.forEach.call(document.querySelectorAll('.cs'),function(e){e.textContent=c});
     $('warn').textContent=w.join(' ');
     var purch=u*s*52, leak=purch*l/100, cont=leak*0.25;
     var tier=u<=15?500:(u<=40?950:null);
@@ -99,8 +102,11 @@
     var r='';
     r+='<tr><td>Contingency, 25%</td><td class="n">'+fmt(cont,c)+'</td><td class="n">'+fmt(leak-cont,c)+'</td></tr>';
     r+='<tr><td>SaaS retainer</td><td class="n">'+(saasAnnual===null?'Custom':fmt(saasAnnual,c))+'</td><td class="n">'+(saasAnnual===null?'—':fmt(leak-saasAnnual,c))+'</td></tr>';
-    r+='<tr><td>Hybrid, $299/mo + 12–15%</td><td class="n">'+fmt(hyLo,c)+' – '+fmt(hyHi,c)+'</td><td class="n">'+fmt(leak-hyHi,c)+' – '+fmt(leak-hyLo,c)+'</td></tr>';
+    r+='<tr><td>Hybrid, '+c+'299/mo + 12–15%</td><td class="n">'+fmt(hyLo,c)+' – '+fmt(hyHi,c)+'</td><td class="n">'+fmt(leak-hyHi,c)+' – '+fmt(leak-hyLo,c)+'</td></tr>';
     $('rows').innerHTML=r;
+    var be='';
+    if(tier!==null&&leak>0){var m=leak/12;be='At '+fmt(m,c)+'/mo of overcharges, 25% contingency is '+fmt(m*0.25,c)+'/mo against '+fmt(tier,c)+'/mo flat. '+(m*0.25>tier?'The flat retainer costs less at this level.':'Contingency costs less at this level.');}
+    $('be').textContent=be;
   }
   ['units','spend','leak','cur'].forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
   calc();
