@@ -1,6 +1,10 @@
 # Hot leads
 
-Last triage: 2026-12-16 19:15 UTC (scheduled reply-triage run)
+Last triage: 2026-12-17 15:15 UTC (scheduled reply-triage run)
+
+## Time-sensitive (2026-12-17)
+- **Explee LinkedIn disconnects 2026-12-18.** Explee notice (2026-12-17 12:38 UTC): 1 person replied to Joseph Basel on LinkedIn in the last two weeks and is waiting for an answer. With no campaign sending, Explee disconnects LinkedIn on Dec 18 (keeping it costs $49/mo; leads and conversations stay either way). The replier is not named in the notice; it may be Todd Keister (Shepherd's Run). Owner: open Explee, read and answer the reply before Dec 18. No spend or link-clicking done by this run.
+
 
 ## Hot
 - **Shepherd's Run - Todd Keister, Executive Chef** - labelled `TB/hot`. Replied 2026-12-09 (UTC 00:42) to an Explee outreach sent 2026-12-08 from jg@baseambersystems.com (not via tenbreads@). He wrote: "thank you for the heads up. When time permits, please send me over your contract for review." Only visible here as an Explee notification (thread 1a25840742266b72); his own address is not in Gmail, so no Gmail reply draft was created. Reply from the Explee inbox.
@@ -83,3 +87,4 @@ Last triage: 2026-12-16 19:15 UTC (scheduled reply-triage run)
 - 2026-12-15 15:15 UTC run: all 23 logged prospect domains, mailer-daemon/postmaster, STOP/unsubscribe/undeliverable (7d) and inbox (3d) checked. No new prospect replies, bounces or unsubscribes (only Medium digests matched "stop"). Todd Keister (TB/hot) and Fresh Today (TB/not-now) unchanged, awaiting owner. No new labels, drafts, suppression or log changes.
 - 2026-12-15 19:15 UTC run: searched inbox (3d) and prospect-domain/bounce/Explee senders (7d). No new prospect replies, bounces or unsubscribes. Only Explee notices: 12-10 sending paused (budget set to $0) and 12-11 billing. Inbox otherwise newsletters/notices. Todd Keister (TB/hot) still awaiting owner reply. No labels, drafts, suppression or log changes.
 - 2026-12-16 15:15 UTC run: all 24 logged prospect domains plus mailer-daemon/postmaster (7d) and inbox (3d) checked. No new prospect replies, bounces or unsubscribes (inbox is newsletters/notices only). Todd Keister (TB/hot) and Fresh Today (TB/not-now) unchanged, awaiting owner. No new labels, drafts, suppression or log changes.
+- 2026-12-17 15:15 run: prospect-domain/bounce/STOP search (5d) and sent (10d) show no new prospect replies, bounces or unsubscribes. New: Explee notice of a waiting LinkedIn reply, disconnect Dec 18 (flagged at top). Shepherd's Run still unanswered 8 days. No labels, drafts, suppression or log changes.
