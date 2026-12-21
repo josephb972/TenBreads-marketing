@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-18 19:15 UTC (scheduled reply-triage run). No new prospect replies, bounces or unsubscribes (searched all outreach-log domains, mailer-daemon and STOP, last 5 days); nothing labelled, no drafts, suppression.csv and outreach-log.csv unchanged. Still open: the unanswered Explee LinkedIn reply (see below).
+Last triage: 2026-12-21 15:15 UTC (scheduled reply-triage run). No new prospect replies, bounces or unsubscribes (searched all outreach-log domains, mailer-daemon, STOP and Explee, last 10 days); nothing labelled, no drafts, suppression.csv and outreach-log.csv unchanged. Still open: the unanswered Explee LinkedIn reply (see below).
 
 ## Time-sensitive (2026-12-18)
 - **Explee disconnected Joseph Basel's LinkedIn at 2026-12-18 12:38 UTC** (no campaign used it; no charge; leads and conversations are kept). The unanswered LinkedIn reply (possibly Todd Keister, Shepherd's Run) is still waiting. Owner: sign in to Explee > Channels, read and answer it; reconnecting costs $49/mo once it sends. No spend or link-clicking done by this run.
