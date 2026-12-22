@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-22 15:11 UTC (scheduled reply-triage run). No new prospect replies, bounces or unsubscribes found (all outreach-log domains, 45 days; mailer-daemon/postmaster, 7 days; Explee, STOP and auto-replies, 2 days). One search reported a message withheld as spam, which this run could not read. Nothing labelled, no drafts; suppression.csv and outreach-log.csv unchanged. Still open: the Todd Keister reply below and the unanswered Explee LinkedIn reply.
+Last triage: 2026-12-22 19:11 UTC (scheduled reply-triage run). No new prospect replies, bounces or unsubscribes found (outreach-log domains, 45 days; mailer-daemon/postmaster and Explee, 7 days; reply, STOP and out-of-office subjects, 2 days). The only prospect-domain message is the already-logged Individual Restaurants auto-acknowledgement. Nothing labelled, no drafts; suppression.csv and outreach-log.csv unchanged. Still open: the Todd Keister reply below and the unanswered Explee LinkedIn reply.
 
 ## Time-sensitive (2026-12-18)
 - **Explee disconnected Joseph Basel's LinkedIn at 2026-12-18 12:38 UTC** (no campaign used it; no charge; leads and conversations are kept). The unanswered LinkedIn reply (possibly Todd Keister, Shepherd's Run) is still waiting. Owner: sign in to Explee > Channels, read and answer it; reconnecting costs $49/mo once it sends. No spend or link-clicking done by this run.
