@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-23 15:11 UTC (scheduled reply-triage run). No new prospect replies, bounces or unsubscribes. Checked: all logged prospect domains including the 2026-12-23 additions, and mailer-daemon/postmaster/Explee/STOP/out-of-office (10 days, all folders that search returns). Spam could not be checked: the Gmail connector withholds spam messages. No outside sends from tenbreads@ in the last 3 days. Nothing labelled, no drafts; suppression.csv and outreach-log.csv unchanged. Still open: the Todd Keister reply below (unanswered since 2026-12-09) and the unanswered Explee LinkedIn reply.
+Last triage: 2026-12-23 19:11 UTC (scheduled reply-triage run). No new prospect replies, bounces or unsubscribes. Checked: all logged prospect domains (4 days), mailer-daemon/postmaster/Explee/STOP/out-of-office (3 days), inbox (1 day) and sent (2 days). Spam could not be checked. Sent mail in the last 2 days is only the internal digest. Nothing labelled, no drafts; suppression.csv and outreach-log.csv unchanged. Still open: the Todd Keister reply below (unanswered since 2026-12-09) and the unanswered Explee LinkedIn reply.
 
 ## Time-sensitive (2026-12-18)
 - **Explee disconnected Joseph Basel's LinkedIn at 2026-12-18 12:38 UTC** (no campaign used it; no charge; leads and conversations are kept). The unanswered LinkedIn reply (possibly Todd Keister, Shepherd's Run) is still waiting. Owner: sign in to Explee > Channels, read and answer it; reconnecting costs $49/mo once it sends. No spend or link-clicking done by this run.
