@@ -1,6 +1,6 @@
 # Hot leads
 
-Last triage: 2026-12-25 15:11 UTC (scheduled reply-triage run). No new replies, hot leads, questions, unsubscribes or bounces from any logged prospect domain. The two 12-24 bounces stay labelled `TB/bounce` and suppressed. No drafts, labels, suppression or log changes. Spam was not checked: Gmail omits it from search results (3 spam messages omitted, senders unknown). Still open: the Todd Keister reply below (unanswered since 2026-12-09) and the unanswered Explee LinkedIn reply.
+Last triage: 2026-12-25 19:11 UTC (scheduled reply-triage run). No new replies, hot leads, questions, unsubscribes or bounces from any logged prospect domain. The two 12-24 bounces stay labelled `TB/bounce` and suppressed. No drafts, labels, suppression or log changes. Spam was not checked: Gmail omits it from search results (3 spam messages omitted, senders unknown). Still open: the Todd Keister reply below (unanswered since 2026-12-09) and the unanswered Explee LinkedIn reply.
 
 ## Time-sensitive (2026-12-18)
 - **Explee disconnected Joseph Basel's LinkedIn at 2026-12-18 12:38 UTC** (no campaign used it; no charge; leads and conversations are kept). The unanswered LinkedIn reply (possibly Todd Keister, Shepherd's Run) is still waiting. Owner: sign in to Explee > Channels, read and answer it; reconnecting costs $49/mo once it sends. No spend or link-clicking done by this run.
