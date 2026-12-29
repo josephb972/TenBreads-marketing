@@ -1,8 +1,10 @@
 # Hot leads
 
-Last triage: 2026-12-28 19:11 UTC (scheduled reply-triage run). No new replies, bounces or unsubscribes since 15:11. No new labels or drafts; suppression.csv and outreach-log.csv unchanged. 6 messages from the last 5 days are in Spam and the Gmail search will not show them: owner, please check Spam for prospect replies.
+Last triage: 2026-12-29 15:11 UTC (scheduled reply-triage run). No new replies, bounces or unsubscribes since 2026-12-28 19:11. No new labels or drafts; suppression.csv and outreach-log.csv unchanged. Gmail search left out 7 Spam messages from the last 7 days, so they were not checked: owner, please look in Spam for prospect replies.
 
-Previous run: 2026-12-28 15:11 UTC (scheduled reply-triage run). No new hot leads, questions or unsubscribes. One wrong-person reply: Hawksmoor (`enquiries@hawksmoor.com`, 26 Dec, "Wrong email address"), labelled `TB/wrong-person`; you already answered it. A short ask for the right contact is saved as a Gmail draft (not sent). The address is now in suppression.csv so the 30 Dec follow-up does not go to it; remove the row if you disagree. The two 12-24 bounces are unchanged. Spam was not checked (Gmail search omits it). Still open: the Todd Keister reply below (unanswered since 2026-12-09).
+Previous run: 2026-12-28 19:11 UTC. No new replies, bounces or unsubscribes.
+
+Earlier run: 2026-12-28 15:11 UTC (scheduled reply-triage run). No new hot leads, questions or unsubscribes. One wrong-person reply: Hawksmoor (`enquiries@hawksmoor.com`, 26 Dec, "Wrong email address"), labelled `TB/wrong-person`; you already answered it. A short ask for the right contact is saved as a Gmail draft (not sent). The address is now in suppression.csv so the 30 Dec follow-up does not go to it; remove the row if you disagree. The two 12-24 bounces are unchanged. Spam was not checked (Gmail search omits it). Still open: the Todd Keister reply below (unanswered since 2026-12-09).
 
 ## Time-sensitive (2026-12-18)
 - **Explee disconnected Joseph Basel's LinkedIn at 2026-12-18 12:38 UTC** (no campaign used it; no charge; leads and conversations are kept). The unanswered LinkedIn reply (possibly Todd Keister, Shepherd's Run) is still waiting. Owner: sign in to Explee > Channels, read and answer it; reconnecting costs $49/mo once it sends. No spend or link-clicking done by this run.
