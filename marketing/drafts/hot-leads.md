@@ -1,6 +1,8 @@
 # Hot leads
 
-Last triage: 2026-12-31 19:11 UTC (scheduled reply-triage run). No new replies, bounces or unsubscribes since 15:11 (mail from the last 3 days, Trash, and a 4-day bounce/auto-reply/STOP search). No new labels or drafts; suppression.csv and outreach-log.csv unchanged. A Spam search (last 10 days) returned no messages and reported 8 omitted, so Spam was not checked: owner, please look there for prospect replies. Still open: the Todd Keister reply below.
+Last triage: 2027-01-01 15:11 UTC (scheduled reply-triage run). No new replies, bounces or unsubscribes since 2026-12-31 19:11 (mail from the last 3 days, Trash, all logged prospect domains over 10 days, bounce/auto-reply/STOP search over 5 days). No new labels or drafts; suppression.csv and outreach-log.csv unchanged. A Spam search (last 10 days) returned no messages and reported 7 omitted, so Spam was not checked: owner, please look there for prospect replies. Still open: the Todd Keister reply below.
+
+Previous run: 2026-12-31 19:11 UTC (scheduled reply-triage run). No new replies, bounces or unsubscribes since 15:11 (mail from the last 3 days, Trash, and a 4-day bounce/auto-reply/STOP search). No new labels or drafts; suppression.csv and outreach-log.csv unchanged. A Spam search (last 10 days) returned no messages and reported 8 omitted, so Spam was not checked: owner, please look there for prospect replies. Still open: the Todd Keister reply below.
 
 Previous run: 2026-12-31 15:11 UTC (scheduled reply-triage run). No new replies, bounces or unsubscribes found (all logged prospect domains, bounce/auto-reply/STOP search, last 4 days). No new labels or drafts; suppression.csv and outreach-log.csv unchanged. A Spam search (last 10 days) returned no messages and reported 8 omitted, so Spam was not checked: owner, please look there for prospect replies. Still open: the Todd Keister reply below.
 
